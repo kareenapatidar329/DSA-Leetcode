@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0179-largest-number) |
+| [0189-rotate-array](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0217-contains-duplicate) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0344-reverse-string) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0002-add-two-numbers) |
+| [0189-rotate-array](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0523-continuous-subarray-sum) |
 ## Matrix
