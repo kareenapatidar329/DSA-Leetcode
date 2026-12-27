@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0078-subsets) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0054-spiral-matrix) |
 | [0085-maximal-rectangle](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0542-01-matrix) |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/kareenapatidar329/DSA-Leetcode/tree/master/0735-asteroid-collision) |
 ## Data Stream
 |  |
